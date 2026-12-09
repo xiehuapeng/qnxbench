@@ -1,0 +1,36 @@
+# Makefile for rtprobe — QNX 8.0 target build (qcc) + Linux host check.
+#
+# QNX build (needs QNX SDP 8.0 installed and sourced):
+#   source ~/qnx800/qnxsdp-env.sh
+#   make -f Makefile.qnx qnx
+#
+# Host syntax/logic check (no SDP needed; uses stub QNX headers):
+#   make -f Makefile.qnx host-check     # syntax + warnings only
+#   make -f Makefile.qnx host-run       # build + run natively on Linux
+#
+# The host build is a smoke test of the probe logic only. Its timings are
+# Linux timings, not QNX real-time measurements — never present host-run
+# numbers as QNX results.
+
+QCC      ?= qcc
+QCCFLAGS ?= -Vgcc_ntox86_64 -O2 -Wall -Wextra
+
+.PHONY: qnx host-check host-run clean
+
+qnx: rtprobe
+
+rtprobe: rtprobe.c
+	$(QCC) $(QCCFLAGS) -o $@ $<
+
+host-check: rtprobe.c
+	gcc -Ihost-stubs -O2 -Wall -Wextra -fsyntax-only rtprobe.c
+	@echo "host-check OK: rtprobe.c is syntactically valid"
+
+host-run: rtprobe-host
+	./rtprobe-host -p 10 -d 3
+
+rtprobe-host: rtprobe.c
+	gcc -Ihost-stubs -O2 -Wall -Wextra -pthread -o $@ rtprobe.c
+
+clean:
+	rm -f rtprobe rtprobe-host

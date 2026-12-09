@@ -1,0 +1,24 @@
+# Build outputs and local work dirs
+PROGRESS.md
+__pycache__/
+*.pyc
+qnxbench-work/
+*.log
+!fixtures/rtprobe-sample.log
+report.txt
+report.json
+
+# Local run artifacts (terminal recordings, demo-video work files)
+run.timing
+run.typescript
+video/
+video-run/
+
+# Target build outputs (kept out of the repo; built by qcc / make)
+target/rtprobe
+target/rtprobe-host
+
+# Downloaded SDP / images (never commit these)
+qnx800/
+*.vmdk
+*.bin

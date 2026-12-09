@@ -1,0 +1,7 @@
+# system_files.custom — mkqnximage snippet (qnxbench template)
+#
+# Adds the freshly built rtprobe binary to the QNX image filesystem.
+# Format is the mkifs buildfile form: <path-in-image>=<host-file>.
+# The placeholder on the last line is replaced by qnxbench with the
+# absolute path of the binary it just cross-compiled with qcc.
+bin/rtprobe={RTPROBE}

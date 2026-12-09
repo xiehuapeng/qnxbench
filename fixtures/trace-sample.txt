@@ -1,0 +1,19 @@
+  TRACE_CYCLES_PER_SEC:: 2648529944
+  TRACE_TRACELOGGER_ARGS:: tracelogger -w -s 8 -f /tmp/trace.kev
+t:0x128a4c0787 CPU:00 THREAD          :THCREATE           pid:725013 tid:4 priority:20 policy:1
+t:0x128a4c0788 CPU:00 THREAD          :THRUNNING          pid:725013 tid:4 priority:20 policy:1
+t:0x128a4c0789 CPU:00 THREAD          :THSEM              pid:725013 tid:5 priority:10 policy:1
+t:0x128a920384 CPU:00 THREAD          :THREADY            pid:725013 tid:4 priority:20 policy:1
+t:0x128acf8778 CPU:00 THREAD          :THRUNNING          pid:725013 tid:4 priority:20 policy:1
+t:0x128ad00000 CPU:00 THREAD          :THREADY            pid:725013 tid:4 priority:20 policy:1
+t:0x128ad10000 CPU:00 THREAD          :THRUNNING          pid:725013 tid:4 priority:20 policy:1
+t:0x128ad20000 CPU:00 THREAD          :THSEM              pid:725013 tid:4 priority:20 policy:1
+t:0x128ad30000 CPU:00 THREAD          :THREADY            pid:725013 tid:5 priority:10 policy:1
+t:0x128ad40000 CPU:00 THREAD          :THRUNNING          pid:725013 tid:5 priority:10 policy:1
+t:0x128ad50000 CPU:00 THREAD          :THSEM              pid:725013 tid:5 priority:10 policy:1
+   PROCTHREAD_NAME
+     pid:725013
+     name: rtprobe
+   PROCCREATE_NAME
+     pid:725013
+     name: system/bin/rtprobe

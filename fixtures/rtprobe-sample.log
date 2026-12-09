@@ -1,0 +1,9 @@
+RTPROBE_START version=1 period_ms=10 duration_s=5 rt_prio=20 load_prio=10 load=1
+RTPROBE_SYS sysname=Linux release=7.0.0-44-generic machine=x86_64 cycles_per_sec=1498613625
+RTPROBE_TICK t=1 elapsed_s=1 samples=100 jitter_us_min=-496.4 jitter_us_max=342.0 jitter_us_mean=-200.7 missed=0 load_iter=614441
+RTPROBE_TICK t=2 elapsed_s=2 samples=200 jitter_us_min=-1058.5 jitter_us_max=972.3 jitter_us_mean=-481.2 missed=0 load_iter=1233623
+RTPROBE_TICK t=3 elapsed_s=3 samples=300 jitter_us_min=-1656.5 jitter_us_max=972.3 jitter_us_mean=-769.4 missed=0 load_iter=1838880
+RTPROBE_TICK t=4 elapsed_s=4 samples=400 jitter_us_min=-2232.4 jitter_us_max=18280.8 jitter_us_mean=-971.2 missed=3 load_iter=2429267
+RTPROBE_TICK t=5 elapsed_s=5 samples=500 jitter_us_min=-2803.6 jitter_us_max=18280.8 jitter_us_mean=-1278.5 missed=3 load_iter=3045031
+RTPROBE_SUMMARY samples=500 jitter_us_min=-2803.6 jitter_us_max=18280.8 jitter_us_mean=-1278.5 jitter_us_p50=-1313.3 jitter_us_p95=-30.7 jitter_us_p99=342.0 missed=3 missed_pct=0.60 load_iter=3045116
+RTPROBE_DONE ok=1

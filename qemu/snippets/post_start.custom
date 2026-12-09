@@ -1,0 +1,7 @@
+# post_start.custom — mkqnximage snippet (qnxbench template)
+#
+# Runs rtprobe automatically at boot, printing to the serial console so
+# the qnxbench host tool can capture the result without any login or
+# networking. 10 ms period, 10 s run, RT prio 20 vs load prio 10.
+# The host tool waits for the RTPROBE_DONE line in the console log.
+/system/bin/rtprobe -p 10 -d 10
